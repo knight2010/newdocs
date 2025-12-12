@@ -72,7 +72,7 @@ jobs:
         run: uv pip install -r requirements-docs-insiders.txt
         env:
           TOKEN: ${{ secrets.TYPER_MKDOCS_MATERIAL_INSIDERS }}
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           key: mkdocs-cards-${{ github.ref }}-v1
           path: .cache
